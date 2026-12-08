@@ -16,6 +16,8 @@ voice recordings (podcasts, voice-overs, interviews).
 To update: stop the app, click **Update** in the menu, then **Start**. The app also shows a
 banner when a new version is out.
 
+- **0.6.1**: stronger mouth click removal: loud clicks in pauses are now turned down fully,
+  and clicks on top of speech are caught too. "t" / "k" / "p" sounds are kept.
 - **0.6.0**: new **Step 3 · Voice tone** (no AI): pitch (keeps the natural tone), bass,
   warmth, presence, air, softness, and loudness to -16 / -14 / -19 / -23 LUFS. Mouth click
   sensitivity now goes to 150 for heavy mouth noise. Smaller downloads: Restore highs is
