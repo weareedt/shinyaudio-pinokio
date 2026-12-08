@@ -1,0 +1,5 @@
+{
+  "title": "ShinyAudio",
+  "description": "AI speech cleanup: remove noise, breaths, mouth clicks and harsh S sounds from voice recordings",
+  "icon": "icon.png"
+}
