@@ -16,6 +16,10 @@ voice recordings (podcasts, voice-overs, interviews).
 To update: stop the app, click **Update** in the menu, then **Start**. The app also shows a
 banner when a new version is out.
 
+- **0.6.0**: new **Step 3 · Voice tone** (no AI): pitch (keeps the natural tone), bass,
+  warmth, presence, air, softness, and loudness to -16 / -14 / -19 / -23 LUFS. Mouth click
+  sensitivity now goes to 150 for heavy mouth noise. Smaller downloads: Restore highs is
+  440 MB instead of 2.1 GB. Harmless server tracebacks are hidden.
 - **0.5.0**: new **Restore highs (AI)** option in step 1: rebuilds the crisp top end that
   the 16k models (and phone / old recordings) lack, without touching the voice itself.
   First use downloads about 2 GB. Players now stop when you start a step again.
@@ -40,7 +44,9 @@ banner when a new version is out.
 4. Optional: turn on breaths / mouth clicks / de-ess and click **2 · Apply extra cleanup**.
    It works on the step 1 result without re-running the AI, so you can try settings
    quickly. Only need the cleanup? Skip step 1 and click step 2 directly.
-5. Results are saved in `app/outputs`; use **Open outputs folder** in the menu.
+5. Optional: set pitch / bass / warmth / presence / air / softness / loudness and click
+   **3 · Apply voice tone**. It works on the newest result above.
+6. Results are saved in `app/outputs`; use **Open outputs folder** in the menu.
 
 Model weights download automatically the first time each model is used (Hugging Face /
 GitHub) and are kept in `app/checkpoints`. **Reset** removes the installed packages
