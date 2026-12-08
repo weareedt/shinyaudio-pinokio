@@ -10,12 +10,17 @@ voice recordings (podcasts, voice-overs, interviews).
 - **Extra cleanup** without AI: reduce breaths, remove mouth clicks, de-ess.
 - **"What was removed"** track so you can check the model is not eating the voice.
 - **Batch** tab for many files at once. Accepts audio and video (M4A, MP4, ...).
+- The API endpoints below run both steps in one call.
 
 ## How to use
 1. Click **Install** (downloads the app, Python packages and PyTorch; several GB).
 2. Click **Start**, then **Open Web UI**.
-3. Upload or record audio, pick a model, click **Denoise**.
-4. Results are saved in `app/outputs`; use **Open outputs folder** in the menu.
+3. Upload or record audio, pick a model, click **1 · AI denoise**. Listen to the result
+   and to "what the AI removed".
+4. Optional: turn on breaths / mouth clicks / de-ess and click **2 · Apply extra cleanup**.
+   It works on the step 1 result without re-running the AI, so you can try settings
+   quickly. Only need the cleanup? Skip step 1 and click step 2 directly.
+5. Results are saved in `app/outputs`; use **Open outputs folder** in the menu.
 
 Model weights download automatically the first time each model is used (Hugging Face /
 GitHub) and are kept in `app/checkpoints`. **Reset** removes the installed packages
