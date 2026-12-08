@@ -12,6 +12,23 @@ voice recordings (podcasts, voice-overs, interviews).
 - **Batch** tab for many files at once. Accepts audio and video (M4A, MP4, ...).
 - The API endpoints below run both steps in one call.
 
+## What's new
+To update: stop the app, click **Update** in the menu, then **Start**. The app also shows a
+banner when a new version is out.
+
+- **0.4.1**: stereo recordings now give stereo results (the cleaned voice in both ears).
+  Before, results were always mono, which some players and video editors play on the
+  left side only.
+- **0.4.0**: much lower GPU memory use: only the model in use stays loaded, and memory is
+  released after each job (idle: about 0.3 GB instead of up to 11 GB). The progress bar
+  says "Loading" only when a model is not in memory yet, and estimates the time.
+- **0.3.0**: two steps. Step 1 is the AI denoise; step 2 (breaths, mouth clicks, de-ess)
+  is optional and runs on the step 1 result without re-running the AI. You can also run
+  only step 2. Step 2 settings are in one panel.
+- **0.2.0**: mouth-click removal also catches bursts of clicks (wet mouth / saliva
+  crackle).
+- **0.1.0**: first version. Shows the version number and an update banner.
+
 ## How to use
 1. Click **Install** (downloads the app, Python packages and PyTorch; several GB).
 2. Click **Start**, then **Open Web UI**.
