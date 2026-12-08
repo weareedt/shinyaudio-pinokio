@@ -16,6 +16,9 @@ voice recordings (podcasts, voice-overs, interviews).
 To update: stop the app, click **Update** in the menu, then **Start**. The app also shows a
 banner when a new version is out.
 
+- **0.5.0**: new **Restore highs (AI)** option in step 1: rebuilds the crisp top end that
+  the 16k models (and phone / old recordings) lack, without touching the voice itself.
+  First use downloads about 2 GB. Players now stop when you start a step again.
 - **0.4.1**: stereo recordings now give stereo results (the cleaned voice in both ears).
   Before, results were always mono, which some players and video editors play on the
   left side only.
